@@ -1,0 +1,63 @@
+historical_research:
+  description: >
+    Conduct detailed historical research on the following topic:
+
+    <Historical Topic>
+    {topic}
+    </Historical Topic>
+
+    Research and identify:
+    - Important rulers and leaders
+    - Major historical events
+    - Administrative systems
+    - Military strategies
+    - Economic and social policies
+    - Alliances and conflicts
+    - Reasons for growth and decline
+
+    Current date: {current_date}
+
+  expected_output: >
+    A detailed historical research report containing:
+    - Timeline of major events
+    - Important rulers and personalities
+    - Governance structure
+    - Key policies and strategies
+    - Military and economic decisions
+    - Major achievements and failures
+    - Structured historical insights
+
+
+historical_policy_analysis:
+  description: >
+    Analyze the historical research findings and generate a detailed
+    historical intelligence and policy analysis report.
+
+    Focus on:
+    - Governance effectiveness
+    - Leadership quality
+    - Strategic military decisions
+    - Economic management
+    - Political stability
+    - Administrative strengths and weaknesses
+    - Causes of success and decline
+
+    Derive modern-day lessons and strategic insights from the historical analysis.
+
+    Current date: {current_date}
+
+    Use the historical research report as context for the analysis.
+
+  expected_output: >
+    A professional historical intelligence report containing:
+    - Summary of historical findings
+    - Analysis of important policies
+    - Leadership and governance evaluation
+    - Strategic and military insights
+    - Economic and political observations
+    - Risk and failure analysis
+    - Modern leadership and policy lessons
+    - Final conclusion
+
+    Store the final report in
+    'resources/reports/historical_intelligence_report.md'
