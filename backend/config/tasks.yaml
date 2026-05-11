@@ -49,7 +49,7 @@ historical_policy_analysis:
     Use the historical research report as context for the analysis.
 
   expected_output: >
-    A professional historical intelligence report containing:
+    A fully structured and professionally formatted Markdown historical intelligence report containing:
     - Summary of historical findings
     - Analysis of important policies
     - Leadership and governance evaluation
@@ -58,6 +58,3 @@ historical_policy_analysis:
     - Risk and failure analysis
     - Modern leadership and policy lessons
     - Final conclusion
-
-    Store the final report in
-    'resources/reports/historical_intelligence_report.md'
